@@ -1,6 +1,22 @@
 # 100 Days and 40 Projects of RxSwift
 Similar with [samvlu's 100-days-of-swift](http://samvlu.com/index.html), but refactor by RxSwift.
 
+**Current toolchain** (after the RxSwift 6 migration)
+- Swift 5
+- Xcode 15 or later
+- iOS 12.0+
+- RxSwift / RxCocoa / RxRelay 6.9, RxDataSources 5.0
+- CocoaPods. Dependencies are no longer committed, so run `pod install` in a project folder and then open its `.xcworkspace`
+
+Notable migration changes from RxSwift 3:
+- `addDisposableTo(_:)` → `disposed(by:)`, `bindNext` → `bind(onNext:)`
+- `Variable` → `BehaviorRelay` (RxRelay)
+- `UIBindingObserver` → `Binder`
+- `RxDataSources` data sources are now created with `configureCell` in the initializer
+- Custom delegate proxies (`CLLocationManager`, `UIImagePickerController`) use the generic `DelegateProxy<P, D>` and are registered; `RxImagePickerDelegateProxy` is registered in `AppDelegate`
+
+Original toolchains:
+
 **Project 1-19**
 - Apple Swift version 2.2 (swiftlang-703.0.18.1 clang-703.0.29)
 - Xcode 7.3

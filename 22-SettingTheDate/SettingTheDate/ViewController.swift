@@ -26,10 +26,11 @@ class ViewController: UIViewController {
         dateFormatter.dateFormat = "MMM dd, yyyy"
         
         button.rx.tap
-            .bind { [weak self] in
+            .bind(onNext: { [weak self] in
                 let selectedDate = dateFormatter.string(from: (self?.datePicker.date)!)
                 self?.title = selectedDate
-            }.addDisposableTo(disposeBag)
+            })
+            .disposed(by: disposeBag)
     }
 
     override func didReceiveMemoryWarning() {

@@ -25,7 +25,7 @@ class ViewController: UIViewController {
             dateformatter.dateStyle = .medium
             dateformatter.timeStyle = .medium
             return dateformatter.string(from: Date())
-        }).bind(to: dateTimeLabel.rx.text).addDisposableTo(disposeBag)
+        }).bind(to: dateTimeLabel.rx.text).disposed(by: disposeBag)
         
     }
 

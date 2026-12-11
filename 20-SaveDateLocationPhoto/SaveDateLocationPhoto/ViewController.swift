@@ -9,6 +9,7 @@
 import UIKit
 import RxSwift
 import RxCocoa
+import RxRelay
 
 class Item {
     let image:UIImage
@@ -24,13 +25,13 @@ class Item {
     }
 }
 
-protocol TableViewDelegate: class {
+protocol TableViewDelegate: AnyObject {
     func addItem(item: Item)
 }
 
 class ViewController: UIViewController, TableViewDelegate {
     @IBOutlet weak var tableView: UITableView!
-    let items = Variable(Array<Item>())
+    let items = BehaviorRelay(value: [Item]())
     let disposeBag = DisposeBag()
     
     override func viewDidLoad() {
@@ -43,7 +44,7 @@ class ViewController: UIViewController, TableViewDelegate {
                 cell.contentText.text = element.content
                 cell.locationLabel.text = element.location
             }
-            .addDisposableTo(disposeBag)
+            .disposed(by: disposeBag)
     }
 
     override func didReceiveMemoryWarning() {
@@ -58,7 +59,7 @@ class ViewController: UIViewController, TableViewDelegate {
     }
 
     func addItem(item: Item) {
-        self.items.value.insert(item, at: 0)
+        items.accept([item] + items.value)
     }
 
 }

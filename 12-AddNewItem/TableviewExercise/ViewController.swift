@@ -9,6 +9,7 @@
 import UIKit
 import RxSwift
 import RxCocoa
+import RxRelay
 
 class ViewController: UIViewController, DataEnteredDelegate {
     @IBOutlet weak var tableview: UITableView!
@@ -16,7 +17,7 @@ class ViewController: UIViewController, DataEnteredDelegate {
 
     let disposeBag = DisposeBag()
     
-    let items = Variable([
+    let items = BehaviorRelay(value: [
         "Mike",
         "Apples",
         "Ham",
@@ -30,18 +31,28 @@ class ViewController: UIViewController, DataEnteredDelegate {
         
         items.asObservable().bind(to: tableview.rx.items(cellIdentifier: "Cell", cellType: UITableViewCell.self), curriedArgument: { (row, element, cell) in
             cell.textLabel?.text = element
-        }).addDisposableTo(disposeBag)
+        }).disposed(by: disposeBag)
         
         tableview.rx.itemDeleted.subscribe(onNext: {
-            indexPath in
-            self.items.value.remove(at: indexPath.row)
-        }).addDisposableTo(disposeBag)
+            [weak self] indexPath in
+            guard let this = self else {
+                return
+            }
+            var newItems = this.items.value
+            newItems.remove(at: indexPath.row)
+            this.items.accept(newItems)
+        }).disposed(by: disposeBag)
         
         tableview.rx.itemMoved.subscribe(onNext: {
-             fromIndexPath, toIndexPath in
-            let ele = self.items.value.remove(at: fromIndexPath.row)
-            self.items.value.insert(ele, at: toIndexPath.row)
-        }).addDisposableTo(disposeBag)
+            [weak self] event in
+            guard let this = self else {
+                return
+            }
+            var newItems = this.items.value
+            let ele = newItems.remove(at: event.sourceIndex.row)
+            newItems.insert(ele, at: event.destinationIndex.row)
+            this.items.accept(newItems)
+        }).disposed(by: disposeBag)
         
     }
     
@@ -61,7 +72,7 @@ class ViewController: UIViewController, DataEnteredDelegate {
     }
     
     func userDidEnterInformation(_ info: String) {
-        items.value.append(info)
+        items.accept(items.value + [info])
     }
 
 }

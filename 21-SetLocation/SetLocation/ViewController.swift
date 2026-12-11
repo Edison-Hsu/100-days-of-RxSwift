@@ -12,8 +12,8 @@ import RxCocoa
 import CoreLocation
 
 private extension Reactive where Base: UILabel {
-    var location: AnyObserver<CLLocation> {
-        return UIBindingObserver(UIElement: base) { label, location in
+    var location: Binder<CLLocation> {
+        return Binder(base) { label, location in
             
             CLGeocoder().reverseGeocodeLocation(location, completionHandler: {(placemarks, error) -> Void in
                 debugPrint(location)
@@ -34,22 +34,22 @@ private extension Reactive where Base: UILabel {
                 }
             })
             
-            }.asObserver()
+            }
     }
 }
 
 private extension Reactive where Base: UIView {
-    var driveAuthorization: AnyObserver<Bool> {
-        return UIBindingObserver(UIElement: base) { view, authorized in
+    var driveAuthorization: Binder<Bool> {
+        return Binder(base) { view, authorized in
             if authorized {
                 view.isHidden = true
-                view.superview?.sendSubview(toBack:view)
+                view.superview?.sendSubviewToBack(view)
             }
             else {
                 view.isHidden = false
-                view.superview?.bringSubview(toFront:view)
+                view.superview?.bringSubviewToFront(view)
             }
-            }.asObserver()
+            }
     }
 }
 
@@ -75,18 +75,18 @@ class ViewController: UIViewController {
         
         geolocationService.location
             .drive(locationLabel.rx.location)
-            .addDisposableTo(disposeBag)
+            .disposed(by: disposeBag)
         
         geolocationService.authorized
             .drive(noGeolocationView.rx.driveAuthorization)
-            .addDisposableTo(disposeBag)
+            .disposed(by: disposeBag)
             
         refreshButton.rx.tap
-            .bindNext{ [weak self] in
+            .bind(onNext: { [weak self] in
                 self?.geolocationService.requestAuthorization()
                 self?.geolocationService.updateLocation()
-            }
-            .addDisposableTo(disposeBag)
+            })
+            .disposed(by: disposeBag)
     }
 
     override func didReceiveMemoryWarning() {

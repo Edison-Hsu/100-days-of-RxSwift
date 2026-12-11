@@ -31,14 +31,14 @@ class ViewController: UIViewController {
                 return
             }
             this.numberLabel.text = String(number+1)
-        }).addDisposableTo(disposeBag)
+        }).disposed(by: disposeBag)
         
         resetButton.rx.tap.subscribe({ [weak self] _ in
             guard let this = self else {
                 return
             }
             this.numberLabel.text = "0"
-        }).addDisposableTo(disposeBag)
+        }).disposed(by: disposeBag)
         
     }
 

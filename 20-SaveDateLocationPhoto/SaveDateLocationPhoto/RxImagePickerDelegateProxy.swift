@@ -5,17 +5,17 @@
 //  Created by Segii Shulga on 1/4/16.
 //  Copyright © 2016 Krunoslav Zaher. All rights reserved.
 //
-#if os(iOS)
+import UIKit
+import RxSwift
+import RxCocoa
+
+/// RxCocoa 4+ no longer ships an image picker delegate proxy, so one is defined here.
+/// It must be registered once before use, see `AppDelegate`:
+/// `RxImagePickerDelegateProxy.register { RxImagePickerDelegateProxy(imagePicker: $0) }`
+open class RxImagePickerDelegateProxy
+    : RxNavigationControllerDelegateProxy, UIImagePickerControllerDelegate {
     
-#if !RX_NO_MODULE
-    import RxSwift
-    import RxCocoa
-#endif
-    import UIKit
-    
-    public class RxImagePickerDelegateProxy
-    : RxNavigationControllerDelegateProxy {
-        
+    public init(imagePicker: UIImagePickerController) {
+        super.init(navigationController: imagePicker)
     }
-    
-#endif
+}

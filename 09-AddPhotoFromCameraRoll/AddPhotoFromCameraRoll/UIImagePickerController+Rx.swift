@@ -8,10 +8,8 @@
 
 #if os(iOS)
     
-#if !RX_NO_MODULE
     import RxSwift
     import RxCocoa
-#endif
     import UIKit
     
     extension Reactive where Base: UIImagePickerController {
@@ -19,11 +17,11 @@
         /**
          Reactive wrapper for `delegate` message.
          */
-        public var didFinishPickingMediaWithInfo: Observable<[String : AnyObject]> {
+        public var didFinishPickingMediaWithInfo: Observable<[UIImagePickerController.InfoKey : AnyObject]> {
             return delegate
                 .methodInvoked(#selector(UIImagePickerControllerDelegate.imagePickerController(_:didFinishPickingMediaWithInfo:)))
                 .map({ (a) in
-                    return try castOrThrow(Dictionary<String, AnyObject>.self, a[1])
+                    return try castOrThrow(Dictionary<UIImagePickerController.InfoKey, AnyObject>.self, a[1])
                 })
         }
         
@@ -46,4 +44,15 @@ fileprivate func castOrThrow<T>(_ resultType: T.Type, _ object: Any) throws -> T
     }
     
     return returnValue
+}
+
+/// RxCocoa 4+ no longer ships an image picker delegate proxy, so one is defined here.
+/// It must be registered once before use, see `AppDelegate`:
+/// `RxImagePickerDelegateProxy.register { RxImagePickerDelegateProxy(imagePicker: $0) }`
+open class RxImagePickerDelegateProxy
+    : RxNavigationControllerDelegateProxy, UIImagePickerControllerDelegate {
+    
+    public init(imagePicker: UIImagePickerController) {
+        super.init(navigationController: imagePicker)
+    }
 }

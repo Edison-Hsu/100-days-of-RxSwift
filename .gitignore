@@ -22,3 +22,7 @@ xcuserdata/
 *.moved-aside
 *.xccheckout
 *.xcscmblueprint
+
+## CocoaPods
+# Run `pod install` in each project folder to fetch dependencies.
+Pods/

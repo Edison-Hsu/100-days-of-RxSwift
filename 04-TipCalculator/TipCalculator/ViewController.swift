@@ -31,7 +31,7 @@ class ViewController: UIViewController {
     let doneButton: UIBarButtonItem = {
         let item = UIBarButtonItem()
         item.title = "Done"
-        item.style = UIBarButtonItemStyle.done
+        item.style = UIBarButtonItem.Style.done
         return item
     }()
 
@@ -58,7 +58,7 @@ class ViewController: UIViewController {
             this.numberTextField.text = "$\(String(format: "%.2f", this.principal))"
             this.calculator()
             this.view.endEditing(true)
-        }).addDisposableTo(disposeBag)
+        }).disposed(by: disposeBag)
         
         slider.rx.value.subscribe({
             [weak self] _ in
@@ -66,7 +66,7 @@ class ViewController: UIViewController {
                 return
             }
             this.calculator()
-        }).addDisposableTo(disposeBag)
+        }).disposed(by: disposeBag)
         
         numberTextField.rx.controlEvent(.touchDown).subscribe({
             [weak self] _ in
@@ -74,7 +74,7 @@ class ViewController: UIViewController {
                 return
             }
             this.numberTextField.text = ""
-        }).addDisposableTo(disposeBag)
+        }).disposed(by: disposeBag)
 
         let numberToolbar = UIToolbar(frame: CGRect(x: 0, y: 0, width: self.view.frame.size.width, height: 44))
         numberToolbar.barStyle = UIBarStyle.default

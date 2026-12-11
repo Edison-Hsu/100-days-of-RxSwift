@@ -32,7 +32,7 @@ class ViewController: UIViewController {
                     .take(1)
             }.map({
                 info in
-                return info[UIImagePickerControllerOriginalImage] as? UIImage
+                return info[.originalImage] as? UIImage
             }).subscribe(onNext: { [weak self] (image) in
                 guard let this = self else {
                     return
@@ -49,7 +49,7 @@ class ViewController: UIViewController {
                 let attString = NSAttributedString(attachment: textAttachment)
                 this.textView.textStorage.insert(attString, at: this.textView.selectedRange.location)
             })
-        .addDisposableTo(disposeBag)
+        .disposed(by: disposeBag)
         
     }
 

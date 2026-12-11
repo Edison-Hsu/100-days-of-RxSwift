@@ -9,6 +9,7 @@
 import UIKit
 import RxSwift
 import RxCocoa
+import RxRelay
 
 class ViewController: UIViewController {
 
@@ -19,7 +20,7 @@ class ViewController: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         
-        let items = Variable([
+        let items = BehaviorRelay(value: [
             "Mike",
             "Apples",
             "Ham",
@@ -42,14 +43,14 @@ class ViewController: UIViewController {
         items.asObservable()
             .bind(to: tableView.rx.items(cellIdentifier: "Cell", cellType: UITableViewCell.self), curriedArgument: { (row, element, cell) in
                 cell.textLabel?.text = element
-            }).addDisposableTo(disposeBag)
+            }).disposed(by: disposeBag)
         
         refreshControl.rx.controlEvent(.valueChanged)
             .subscribe(onNext: {
-                _ in
-                items.value = items2
-                self.refreshControl.endRefreshing()
-            }).addDisposableTo(disposeBag)
+                [weak self] _ in
+                items.accept(items2)
+                self?.refreshControl.endRefreshing()
+            }).disposed(by: disposeBag)
         
         tableView.addSubview(refreshControl)
         

@@ -21,7 +21,7 @@ class ViewController: UIViewController {
         textView.becomeFirstResponder()
         
         let gesture = UISwipeGestureRecognizer()
-        gesture.direction = UISwipeGestureRecognizerDirection.down
+        gesture.direction = UISwipeGestureRecognizer.Direction.down
         
         _ = gesture.rx.event.subscribe({
             [weak self] _ in

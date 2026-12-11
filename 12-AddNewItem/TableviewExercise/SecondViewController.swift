@@ -9,7 +9,7 @@
 import UIKit
 
 // protocol used for sending data back
-protocol DataEnteredDelegate: class {
+protocol DataEnteredDelegate: AnyObject {
     func userDidEnterInformation(_ info: String)
 }
 

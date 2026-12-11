@@ -9,6 +9,7 @@
 import UIKit
 import RxSwift
 import RxCocoa
+import RxRelay
 
 class ViewController: UIViewController {
     @IBOutlet weak var tableview: UITableView!
@@ -20,7 +21,7 @@ class ViewController: UIViewController {
         
         self.navigationItem.leftBarButtonItem = self.editButtonItem
         
-        let items = Variable([
+        let items = BehaviorRelay(value: [
             "Mike",
             "Apples",
             "Ham",
@@ -30,18 +31,22 @@ class ViewController: UIViewController {
         items.asObservable()
             .bind(to: tableview.rx.items(cellIdentifier: "Cell", cellType: UITableViewCell.self), curriedArgument: { (row, element, cell) in
                 cell.textLabel?.text = element
-            }).addDisposableTo(disposeBag)
+            }).disposed(by: disposeBag)
         
         tableview.rx.itemDeleted.subscribe(onNext: {
             indexPath in
-            items.value.remove(at: indexPath.row)
-        }).addDisposableTo(disposeBag)
+            var newItems = items.value
+            newItems.remove(at: indexPath.row)
+            items.accept(newItems)
+        }).disposed(by: disposeBag)
         
         tableview.rx.itemMoved.subscribe(onNext: {
-            fromIndexPath, toIndexPath in
-            let ele = items.value.remove(at: fromIndexPath.row)
-            items.value.insert(ele, at: toIndexPath.row)
-        }).addDisposableTo(disposeBag)
+            event in
+            var newItems = items.value
+            let ele = newItems.remove(at: event.sourceIndex.row)
+            newItems.insert(ele, at: event.destinationIndex.row)
+            items.accept(newItems)
+        }).disposed(by: disposeBag)
         
     }
     

@@ -45,25 +45,24 @@ class ViewController: UIViewController, UITableViewDelegate {
         SectionModel(model: "S", items: ["Susan Fisher", "Susan Ford", "Susan Ford", "Susan Hernandez", "Susan Howard"]),
         ])
     
-    let dataSource = RxTableViewSectionedReloadDataSource<SectionModel<String, String>>()
+    let dataSource = RxTableViewSectionedReloadDataSource<SectionModel<String, String>>(
+        configureCell: { (_, tv, indexPath, element) in
+            let cell = tv.dequeueReusableCell(withIdentifier: "Cell")!
+            cell.textLabel?.text = element
+            return cell
+        })
     
     override func viewDidLoad() {
         super.viewDidLoad()
         
         let dataSource = setupDataSource()
         items.bind(to: tableview.rx.items(dataSource: dataSource))
-            .addDisposableTo(disposeBag)
+            .disposed(by: disposeBag)
         
         _ = tableview.rx.setDelegate(self)
     }
     
     func setupDataSource() -> RxTableViewSectionedReloadDataSource<SectionModel<String, String>> {
-        dataSource.configureCell = { (_, tv, indexPath, element) in
-            let cell = tv.dequeueReusableCell(withIdentifier: "Cell")!
-            cell.textLabel?.text = element
-            return cell
-        }
-        
         dataSource.sectionForSectionIndexTitle = { (datasource, title, index) -> Int in
             print("\(index)")
             return index

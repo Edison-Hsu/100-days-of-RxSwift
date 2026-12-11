@@ -24,14 +24,14 @@ class AddPostViewController: UIViewController {
     let cameraButton: UIBarButtonItem = {
         let btn = UIBarButtonItem()
         btn.image = UIImage(named: "camera")!.withRenderingMode(.alwaysOriginal)
-        btn.tintColor = UIColor.init(colorLiteralRed: 239/255, green: 249/255, blue: 246/255, alpha: 1.0)
+        btn.tintColor = UIColor(red: 239/255, green: 249/255, blue: 246/255, alpha: 1.0)
         return btn
     }()
     
     let locationButton: UIBarButtonItem = {
         let btn = UIBarButtonItem()
         btn.image = UIImage(named: "location")!.withRenderingMode(.alwaysOriginal)
-//        btn.tintColor = UIColor.init(colorLiteralRed: 239/255, green: 249/255, blue: 246/255, alpha: 1.0)
+//        btn.tintColor = UIColor(red: 239/255, green: 249/255, blue: 246/255, alpha: 1.0)
         return btn
     }()
 

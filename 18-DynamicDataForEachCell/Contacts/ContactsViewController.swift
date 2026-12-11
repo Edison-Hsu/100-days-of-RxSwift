@@ -16,7 +16,28 @@ class ContactsViewController: UIViewController {
     @IBOutlet weak var tableView: UITableView!
     let disposeBag = DisposeBag()
     
-    let dataSource = RxTableViewSectionedReloadDataSource<SectionModel<String, [String:String]>>()
+    let dataSource = RxTableViewSectionedReloadDataSource<SectionModel<String, [String:String]>>(
+        configureCell: { (_, tv, indexPath, element) in
+            let cell = tv.dequeueReusableCell(withIdentifier: "Content")!
+            cell.textLabel?.text = element["name"]
+
+            let image = UIImage(named: element["avatar"]!)
+            let imageSize = CGSize(width: 36, height: 36)
+
+            UIGraphicsBeginImageContextWithOptions(imageSize, false, 0.0)
+            let imageRect = CGRect(x: 0, y: 0, width: imageSize.width, height: imageSize.height)
+            image?.draw(in: imageRect)
+
+
+            cell.imageView?.layer.cornerRadius = 18
+            cell.imageView?.layer.masksToBounds = true
+
+            cell.imageView?.image = UIGraphicsGetImageFromCurrentImageContext()
+
+            UIGraphicsEndImageContext()
+
+            return cell
+        })
     
     override func viewDidLoad() {
         super.viewDidLoad()
@@ -54,7 +75,7 @@ class ContactsViewController: UIViewController {
         self.edgesForExtendedLayout = UIRectEdge()
         
         items.bind(to: tableView.rx.items(dataSource: dataSource))
-            .addDisposableTo(disposeBag)
+            .disposed(by: disposeBag)
         
         tableView.rx.itemSelected.subscribe(onNext: {
             [weak self] indexPath in
@@ -71,7 +92,7 @@ class ContactsViewController: UIViewController {
             vc._mobile = item["mobile"]!
             
             this.navigationController?.pushViewController(vc, animated: true)
-        }).addDisposableTo(disposeBag)
+        }).disposed(by: disposeBag)
         
         _ = tableView.rx.setDelegate(self)
         
@@ -83,28 +104,6 @@ class ContactsViewController: UIViewController {
     }
 
     func setupDataSource() -> RxTableViewSectionedReloadDataSource<SectionModel<String, [String:String]>> {
-        dataSource.configureCell = { (_, tv, indexPath, element) in
-            let cell = tv.dequeueReusableCell(withIdentifier: "Content")!
-            cell.textLabel?.text = element["name"]
-            
-            let image = UIImage(named: element["avatar"]!)
-            let imageSize = CGSize(width: 36, height: 36)
-            
-            UIGraphicsBeginImageContextWithOptions(imageSize, false, 0.0)
-            let imageRect = CGRect(x: 0, y: 0, width: imageSize.width, height: imageSize.height)
-            image?.draw(in: imageRect)
-            
-        
-            cell.imageView?.layer.cornerRadius = 18
-            cell.imageView?.layer.masksToBounds = true
-            
-            cell.imageView?.image = UIGraphicsGetImageFromCurrentImageContext()
-            
-            UIGraphicsEndImageContext()
-            
-            return cell
-        }
-        
         return dataSource
     }
     
@@ -146,7 +145,7 @@ extension ContactsViewController: UITableViewDelegate {
     func tableView(_ tableView: UITableView, viewForHeaderInSection section: Int) -> UIView? {
         let cell = tableView.dequeueReusableCell(withIdentifier: "Header")
         let greenColour = UIColor(red: 139/255, green: 87/255, blue: 42/255, alpha: 1)
-        let attributedColour = [NSForegroundColorAttributeName : greenColour];
+        let attributedColour = [NSAttributedString.Key.foregroundColor: greenColour];
         let attributedString = NSAttributedString(string: dataSource[section].model, attributes: attributedColour)
         cell!.textLabel?.attributedText = attributedString
         return cell

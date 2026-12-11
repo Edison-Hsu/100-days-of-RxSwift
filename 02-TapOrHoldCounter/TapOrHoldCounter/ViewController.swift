@@ -32,7 +32,7 @@ class ViewController: UIViewController {
                     return
                 }
                 this.numberLabel.text = String(number+1)
-            }).addDisposableTo(disposeBag)
+            }).disposed(by: disposeBag)
         self.tapButton.addGestureRecognizer(longPressGesture)
         
         tapButton.rx.tap
@@ -47,7 +47,7 @@ class ViewController: UIViewController {
                     return
                 }
                 this.numberLabel.text = String(number+1)
-            }).addDisposableTo(disposeBag)
+            }).disposed(by: disposeBag)
         
         resetButton.rx.tap
             .subscribe(onNext: { [weak self] in
@@ -55,7 +55,7 @@ class ViewController: UIViewController {
                     return
                 }
                 this.numberLabel.text = "0"
-            }).addDisposableTo(disposeBag)
+            }).disposed(by: disposeBag)
         
     }
 

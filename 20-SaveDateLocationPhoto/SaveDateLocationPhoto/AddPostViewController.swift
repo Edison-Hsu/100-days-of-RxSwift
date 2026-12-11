@@ -12,8 +12,8 @@ import RxCocoa
 import CoreLocation
 
 private extension Reactive where Base: UILabel {
-    var location: AnyObserver<CLLocation> {
-        return UIBindingObserver(UIElement: base) { label, location in
+    var location: Binder<CLLocation> {
+        return Binder(base) { label, location in
 
             CLGeocoder().reverseGeocodeLocation(location, completionHandler: {(placemarks, error) -> Void in
                 debugPrint(location)
@@ -34,7 +34,7 @@ private extension Reactive where Base: UILabel {
                 }
             })
             
-            }.asObserver()
+            }
     }
 }
 
@@ -45,17 +45,17 @@ func displayLocationInfo(placemark: CLPlacemark) -> String {
 }
 
 private extension Reactive where Base: UIView {
-    var driveAuthorization: AnyObserver<Bool> {
-        return UIBindingObserver(UIElement: base) { view, authorized in
+    var driveAuthorization: Binder<Bool> {
+        return Binder(base) { view, authorized in
             if authorized {
                 view.isHidden = true
-                view.superview?.sendSubview(toBack:view)
+                view.superview?.sendSubviewToBack(view)
             }
             else {
                 view.isHidden = false
-                view.superview?.bringSubview(toFront:view)
+                view.superview?.bringSubviewToFront(view)
             }
-            }.asObserver()
+            }
     }
 }
 
@@ -84,7 +84,7 @@ class AddPostViewController: UIViewController {
     let cameraButton: UIBarButtonItem = {
         let btn = UIBarButtonItem()
         btn.image = UIImage(named: "camera")!.withRenderingMode(.alwaysOriginal)
-        btn.tintColor = UIColor.init(colorLiteralRed: 239/255, green: 249/255, blue: 246/255, alpha: 1.0)
+        btn.tintColor = UIColor(red: 239/255, green: 249/255, blue: 246/255, alpha: 1.0)
         return btn
     }()
     
@@ -129,31 +129,33 @@ class AddPostViewController: UIViewController {
                 .take(1)
             }
             .map { info in
-                return info[UIImagePickerControllerEditedImage] as? UIImage
+                return info[.editedImage] as? UIImage
             }
             .bind(to: imageView.rx.image)
-            .addDisposableTo(disposeBag)
+            .disposed(by: disposeBag)
         
         geolocationService.authorized
             .drive(noGeolocationView.rx.driveAuthorization)
-            .addDisposableTo(disposeBag)
+            .disposed(by: disposeBag)
         
         geolocationService.location
             .drive(locationLabel.rx.location)
-            .addDisposableTo(disposeBag)
+            .disposed(by: disposeBag)
         
         locationButton.rx.tap
-            .bind { [weak self] in
+            .bind(onNext: { [weak self] in
                 self?.geolocationService.updateLocation()
-            }.addDisposableTo(disposeBag)
+            })
+            .disposed(by: disposeBag)
         
         cancelButton.rx.tap
-            .bind { [weak self] in
+            .bind(onNext: { [weak self] in
                 _ = self?.navigationController?.popViewController(animated: true)
-            }.addDisposableTo(disposeBag)
+            })
+            .disposed(by: disposeBag)
         
         doneButton.rx.tap
-            .bind { [weak self] in
+            .bind(onNext: { [weak self] in
                 let currentDateTime = Date()
                 let formatter = DateFormatter()
                 formatter.timeStyle = .medium
@@ -165,7 +167,8 @@ class AddPostViewController: UIViewController {
                                 location: (self?.locationLabel.text!)!)
                 self?.delegate?.addItem(item: item)
                 _ = self?.navigationController?.popViewController(animated: true)
-            }.addDisposableTo(disposeBag)
+            })
+            .disposed(by: disposeBag)
     }
 
     override func didReceiveMemoryWarning() {

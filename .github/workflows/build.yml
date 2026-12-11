@@ -6,10 +6,16 @@ on:
   pull_request:
   workflow_dispatch:
 
+# Cancel superseded runs on the same branch or PR.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build:
     name: ${{ matrix.project }}
     runs-on: macos-latest
+    timeout-minutes: 30
     # iAd was removed from the iOS SDK, so project 03 is not expected to build.
     continue-on-error: ${{ matrix.project == '03-SwiftIAd' }}
     strategy:

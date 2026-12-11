@@ -234,15 +234,6 @@ What I Learned:
 - How to use UISlider in RxSwift
 - Create a toolbar above the keyboard
 
-## PROJECT 3 - Swift iAd
-##### 2016-04-02
-
-![gif](gifs/3-swift-iad.gif)
-
-What I Learned:
-
-- Hot to add iAd banner by using Swift
-
 ## PROJECT 2 - Tap Or Hold Counter
 ##### 2016-03-30
 

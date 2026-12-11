@@ -16,15 +16,12 @@ jobs:
     name: ${{ matrix.project }}
     runs-on: macos-latest
     timeout-minutes: 30
-    # iAd was removed from the iOS SDK, so project 03 is not expected to build.
-    continue-on-error: ${{ matrix.project == '03-SwiftIAd' }}
     strategy:
       fail-fast: false
       matrix:
         project:
           - 01-TapCounter
           - 02-TapOrHoldCounter
-          - 03-SwiftIAd
           - 04-TipCalculator
           - 05-BasicTableView
           - 06-GettingCurrentDateAndTime
@@ -47,7 +44,7 @@ jobs:
       run:
         working-directory: ${{ matrix.project }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Install pods
         if: hashFiles(format('{0}/Podfile', matrix.project)) != ''

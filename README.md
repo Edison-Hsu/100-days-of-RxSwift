@@ -7,7 +7,7 @@ The 40 projects of [samvlu's 100 Days of Swift](https://samvlu.com/index.html), 
 | Version | Done |
 |---|---|
 | UIKit + RxSwift | 1–22 (except 3, the iAd framework no longer exists) |
-| SwiftUI | 1, 2, 4–8, 10–14 |
+| SwiftUI | 1, 2, 4–14, 16–22 |
 
 **UIKit + RxSwift toolchain** (after the RxSwift 6 migration)
 - Swift 5

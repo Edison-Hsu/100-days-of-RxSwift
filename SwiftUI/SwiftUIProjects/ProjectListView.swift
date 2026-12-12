@@ -51,6 +51,14 @@ func projectView(for project: ProjectInfo) -> AnyView? {
     case 20: AnyView(SaveDateLocationPhotoView())
     case 21: AnyView(SetLocationView())
     case 22: AnyView(SettingTheDateView())
+    case 23: AnyView(ChangeDateAndTimeView())
+    case 24: AnyView(CustomCollectionView())
+    case 25: AnyView(ScrollViewsView())
+    case 26: AnyView(ActionSheetView())
+    case 27: AnyView(SearchBarInTableView())
+    case 28: AnyView(ImageCarouselView())
+    case 29: AnyView(MultipleCollectionViewsView())
+    case 30: AnyView(SegmentedControlViewsView())
     default: nil
     }
 }

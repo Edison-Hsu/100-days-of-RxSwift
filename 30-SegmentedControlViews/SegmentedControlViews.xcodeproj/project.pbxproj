@@ -1,0 +1,223 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		365C66E61F19405BE187CBD0 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB6F2D1868AE17C58AC208EE /* AppDelegate.swift */; };
+		ACA91B45433DE92A84C1A38C /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D5FE9BAD0828E9D801F4E61 /* ViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F4F117213A6171CA4B4F17AD /* SegmentedControlViews.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SegmentedControlViews.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB6F2D1868AE17C58AC208EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDelegate.swift"; sourceTree = "<group>"; };
+		4D5FE9BAD0828E9D801F4E61 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ViewController.swift"; sourceTree = "<group>"; };
+		F1E9A796AAE9D586C7A68AC4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6CA23FB111F650EA9F281612 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		73D23B3A69A9F96B8FEA56EB = {
+			isa = PBXGroup;
+			children = (
+				61FA2806FEA2A1345BB0354F /* SegmentedControlViews */,
+				CC9E484AA0B20CAA21BAC4C0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		61FA2806FEA2A1345BB0354F /* SegmentedControlViews */ = {
+			isa = PBXGroup;
+			children = (
+				BB6F2D1868AE17C58AC208EE /* AppDelegate.swift */,
+				4D5FE9BAD0828E9D801F4E61 /* ViewController.swift */,
+				F1E9A796AAE9D586C7A68AC4 /* Info.plist */,
+			);
+			path = SegmentedControlViews;
+			sourceTree = "<group>";
+		};
+		CC9E484AA0B20CAA21BAC4C0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F4F117213A6171CA4B4F17AD /* SegmentedControlViews.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D5479AA20EEB5957A38FFD95 /* SegmentedControlViews */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 24FF9D375B24CD0EA4E8B910 /* Build configuration list for PBXNativeTarget "SegmentedControlViews" */;
+			buildPhases = (
+				36AEE1027D6BACD7BA6F5086 /* Sources */,
+				6CA23FB111F650EA9F281612 /* Frameworks */,
+				2891F85C91FE0E74964B6F6D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SegmentedControlViews;
+			productName = SegmentedControlViews;
+			productReference = F4F117213A6171CA4B4F17AD /* SegmentedControlViews.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		54E6AD46962862696BCADFBB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 87461A09091D17864571454C /* Build configuration list for PBXProject "SegmentedControlViews" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 73D23B3A69A9F96B8FEA56EB;
+			productRefGroup = CC9E484AA0B20CAA21BAC4C0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D5479AA20EEB5957A38FFD95 /* SegmentedControlViews */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2891F85C91FE0E74964B6F6D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		36AEE1027D6BACD7BA6F5086 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				365C66E61F19405BE187CBD0 /* AppDelegate.swift in Sources */,
+				ACA91B45433DE92A84C1A38C /* ViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		8FBE82063491F0F72797287B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		41558137CEF07C0547D7B733 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = iphoneos;
+			};
+			name = Release;
+		};
+		7251779D06542C0B9C367AF1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = SegmentedControlViews/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "edison.SegmentedControlViews";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9939CC580F0AF58666304466 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = SegmentedControlViews/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "edison.SegmentedControlViews";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		87461A09091D17864571454C /* Build configuration list for PBXProject "SegmentedControlViews" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8FBE82063491F0F72797287B /* Debug */,
+				41558137CEF07C0547D7B733 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		24FF9D375B24CD0EA4E8B910 /* Build configuration list for PBXNativeTarget "SegmentedControlViews" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7251779D06542C0B9C367AF1 /* Debug */,
+				9939CC580F0AF58666304466 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 54E6AD46962862696BCADFBB /* Project object */;
+}

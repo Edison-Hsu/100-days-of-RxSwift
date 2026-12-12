@@ -6,13 +6,13 @@ The 40 projects of [samvlu's 100 Days of Swift](https://samvlu.com/index.html), 
 
 | Version | Done |
 |---|---|
-| UIKit + RxSwift | 1–22 (except 3, the iAd framework no longer exists) |
-| SwiftUI | 1, 2, 4–14, 16–22 |
+| UIKit + RxSwift | 1–30 (except 3, the iAd framework no longer exists) |
+| SwiftUI | 1, 2, 4–14, 16–30 |
 
 **UIKit + RxSwift toolchain** (after the RxSwift 6 migration)
 - Swift 5
 - Xcode 15 or later
-- iOS 12.0+
+- iOS 12.0+ (projects 23 and later: iOS 13.0+, built in code without storyboards)
 - RxSwift / RxCocoa / RxRelay 6.9, RxDataSources 5.0
 - CocoaPods. Dependencies are no longer committed, so run `pod install` in a project folder and then open its `.xcworkspace`
 
@@ -38,6 +38,56 @@ Original toolchains:
 - iOS 10.0
 - Simulator iPhone 7
 - RxSwift 3.0
+
+## PROJECT 30 - SEGMENTED CONTROL VIEWS
+##### Added 2026-12
+
+- Switch child view controllers with `UISegmentedControl.rx.selectedSegmentIndex`
+- SwiftUI: a segmented `Picker` bound to an enum
+
+## PROJECT 29 - MULTIPLE COLLECTION VIEWS
+##### Added 2026-12
+
+- Two collection views, each bound to the same `BehaviorRelay` with `rx.items`
+- SwiftUI: a horizontal `ScrollView` and a `LazyVGrid` reading one `@State`
+
+## PROJECT 28 - IMAGE CAROUSEL
+##### Added 2026-12
+
+- Snap to a card with a `UICollectionViewFlowLayout` subclass
+- Follow the centered card with `rx.contentOffset`
+- SwiftUI: `scrollTargetBehavior(.viewAligned)` and `scrollPosition(id:)`
+
+## PROJECT 27 - SEARCH BAR IN TABLE VIEW
+##### Added 2026-12
+
+- `UISearchController` with `searchBar.rx.text`, `debounce` and `distinctUntilChanged`
+- SwiftUI: `.searchable` and a computed filter
+
+## PROJECT 26 - ACTION SHEET
+##### Added 2026-12
+
+- Wrap `UIAlertController` in `Observable.create` and chain it with `flatMapFirst`
+- SwiftUI: `confirmationDialog`
+
+## PROJECT 25 - SCROLL VIEWS
+##### Added 2026-12
+
+- Paging `UIScrollView` with a page control driven by `rx.contentOffset`
+- SwiftUI: `scrollTargetBehavior(.paging)` and `containerRelativeFrame`
+
+## PROJECT 24 - CUSTOM COLLECTION VIEW
+##### Added 2026-12
+
+- Custom `UICollectionViewCell` bound with `rx.items(cellIdentifier:cellType:)`
+- `rx.modelSelected`
+- SwiftUI: `LazyVGrid`
+
+## PROJECT 23 - CHANGE DATE AND TIME
+##### Added 2026-12
+
+- Push a picker screen and follow its `rx.date` with `flatMapLatest`
+- SwiftUI: pass a `Binding` to the picker screen
 
 ## PROJECT 22 - SETTING THE DATE
 ##### 2016-11-11

@@ -1,0 +1,223 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D6208E2237285925C2D81A1B /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51C71E10AD204C6DA00EDB79 /* AppDelegate.swift */; };
+		118EC30E2DE31E52575896E3 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91F9D95FF4A8AE65BEDBF97D /* ViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		83803D786EB57E038B60C5DB /* ImageCarousel.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ImageCarousel.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		51C71E10AD204C6DA00EDB79 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDelegate.swift"; sourceTree = "<group>"; };
+		91F9D95FF4A8AE65BEDBF97D /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ViewController.swift"; sourceTree = "<group>"; };
+		088CF50DCA56B5EBC2F661D6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6CD665CA9B148AFE65DEA3AD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		86150D69028CB8157B3A2681 = {
+			isa = PBXGroup;
+			children = (
+				3440B3852F8A04827F6B9461 /* ImageCarousel */,
+				17A42FC1DD89AD937EDBAA1C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3440B3852F8A04827F6B9461 /* ImageCarousel */ = {
+			isa = PBXGroup;
+			children = (
+				51C71E10AD204C6DA00EDB79 /* AppDelegate.swift */,
+				91F9D95FF4A8AE65BEDBF97D /* ViewController.swift */,
+				088CF50DCA56B5EBC2F661D6 /* Info.plist */,
+			);
+			path = ImageCarousel;
+			sourceTree = "<group>";
+		};
+		17A42FC1DD89AD937EDBAA1C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				83803D786EB57E038B60C5DB /* ImageCarousel.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		88C13ACF8A896268E37A58A8 /* ImageCarousel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DC72FEBF29ACCF2DE42F08B4 /* Build configuration list for PBXNativeTarget "ImageCarousel" */;
+			buildPhases = (
+				60B4DDD2D3441021047EA635 /* Sources */,
+				6CD665CA9B148AFE65DEA3AD /* Frameworks */,
+				3FB750EAC4F41467EB55DD47 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ImageCarousel;
+			productName = ImageCarousel;
+			productReference = 83803D786EB57E038B60C5DB /* ImageCarousel.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5498FBD4925999A2B93E4137 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 5B902CA955157C9F949B1754 /* Build configuration list for PBXProject "ImageCarousel" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 86150D69028CB8157B3A2681;
+			productRefGroup = 17A42FC1DD89AD937EDBAA1C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				88C13ACF8A896268E37A58A8 /* ImageCarousel */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3FB750EAC4F41467EB55DD47 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		60B4DDD2D3441021047EA635 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D6208E2237285925C2D81A1B /* AppDelegate.swift in Sources */,
+				118EC30E2DE31E52575896E3 /* ViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		EB862100494890E49D496810 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		9F9ADD94DD886B1943418572 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = iphoneos;
+			};
+			name = Release;
+		};
+		D1D43A570982D4642545EF82 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = ImageCarousel/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "edison.ImageCarousel";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		177875B4CAD21B9D07367EF9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = ImageCarousel/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "edison.ImageCarousel";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5B902CA955157C9F949B1754 /* Build configuration list for PBXProject "ImageCarousel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EB862100494890E49D496810 /* Debug */,
+				9F9ADD94DD886B1943418572 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DC72FEBF29ACCF2DE42F08B4 /* Build configuration list for PBXNativeTarget "ImageCarousel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D1D43A570982D4642545EF82 /* Debug */,
+				177875B4CAD21B9D07367EF9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5498FBD4925999A2B93E4137 /* Project object */;
+}

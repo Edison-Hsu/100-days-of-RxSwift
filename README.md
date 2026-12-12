@@ -1,7 +1,15 @@
-# 100 Days and 40 Projects of RxSwift
-Similar with [samvlu's 100-days-of-swift](http://samvlu.com/index.html), but refactor by RxSwift.
+# 40 iOS Projects: UIKit + RxSwift vs SwiftUI
+The 40 projects of [samvlu's 100 Days of Swift](https://samvlu.com/index.html), written twice so the two approaches can be compared side by side:
 
-**Current toolchain** (after the RxSwift 6 migration)
+- **UIKit + RxSwift**: the numbered folders (`01-TapCounter`, `02-TapOrHoldCounter`, ...), one Xcode project each. Originally written in 2016 and since upgraded to RxSwift 6 and Swift 5.
+- **SwiftUI**: one app in [`SwiftUI/`](SwiftUI) that lists all 40 projects and opens a screen for each one done so far. Open `SwiftUI/SwiftUIProjects.xcodeproj` (Xcode 16 or later, iOS 17+, Swift 6, no dependencies). Each file in `SwiftUI/SwiftUIProjects/Projects` names the UIKit file it corresponds to.
+
+| Version | Done |
+|---|---|
+| UIKit + RxSwift | 1–22 (except 3, the iAd framework no longer exists) |
+| SwiftUI | 1, 2, 4–8, 10–14 |
+
+**UIKit + RxSwift toolchain** (after the RxSwift 6 migration)
 - Swift 5
 - Xcode 15 or later
 - iOS 12.0+

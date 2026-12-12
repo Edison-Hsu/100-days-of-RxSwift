@@ -1,0 +1,70 @@
+name: Build
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+# Cancel superseded runs on the same branch or PR.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: ${{ matrix.project }}
+    runs-on: macos-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        project:
+          - 01-TapCounter
+          - 02-TapOrHoldCounter
+          - 04-TipCalculator
+          - 05-BasicTableView
+          - 06-GettingCurrentDateAndTime
+          - 07-PassingDataToAnotherView
+          - 08-SwipeToDismissKeyboard
+          - 09-AddPhotoFromCameraRoll
+          - 10-PullToRefreshTableView
+          - 11-DeletingAndRearranging
+          - 12-AddNewItem
+          - 13-StickySectionHeaders
+          - 14-Jumpbar
+          - 16-BuildingTheUserInterface
+          - 17-TheModelAndControllers
+          - 18-DynamicDataForEachCell
+          - 19-ButtonsAboveKeyboard
+          - 20-SaveDateLocationPhoto
+          - 21-SetLocation
+          - 22-SettingTheDate
+    defaults:
+      run:
+        working-directory: ${{ matrix.project }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Install pods
+        if: hashFiles(format('{0}/Podfile', matrix.project)) != ''
+        run: pod install
+
+      - name: Build for iOS Simulator
+        run: |
+          set -o pipefail
+          project=$(ls -d *.xcodeproj | head -1)
+          # The app target is the first target of the project.
+          scheme=$(xcodebuild -list -json -project "$project" | jq -r '.project.targets[0]')
+          if ls -d *.xcworkspace >/dev/null 2>&1; then
+            container=(-workspace "$(ls -d *.xcworkspace | head -1)")
+          else
+            container=(-project "$project")
+          fi
+          echo "Building scheme '$scheme' in ${container[*]}"
+          xcodebuild build \
+            "${container[@]}" \
+            -scheme "$scheme" \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO

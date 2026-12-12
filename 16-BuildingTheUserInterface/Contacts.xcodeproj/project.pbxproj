@@ -61,7 +61,7 @@
 				F5867FFA1CDE46C500BB1709 /* LaunchScreen.storyboard */,
 				F5867FFD1CDE46C500BB1709 /* Info.plist */,
 			);
-			path = Contacts;
+			name = Contacts;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */

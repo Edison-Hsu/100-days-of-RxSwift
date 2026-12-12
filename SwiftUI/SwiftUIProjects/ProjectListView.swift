@@ -38,11 +38,19 @@ func projectView(for project: ProjectInfo) -> AnyView? {
     case 6: AnyView(CurrentDateTimeView())
     case 7: AnyView(PassingDataView())
     case 8: AnyView(SwipeToDismissKeyboardView())
+    case 9: AnyView(AddPhotoFromCameraRollView())
     case 10: AnyView(PullToRefreshView())
     case 11: AnyView(DeletingAndRearrangingView())
     case 12: AnyView(AddNewItemView())
     case 13: AnyView(StickySectionHeadersView())
     case 14: AnyView(JumpbarView())
+    case 16: AnyView(BuildingTheUserInterfaceView())
+    case 17: AnyView(TheModelAndControllersView())
+    case 18: AnyView(DynamicDataForEachCellView())
+    case 19: AnyView(ButtonsAboveKeyboardView())
+    case 20: AnyView(SaveDateLocationPhotoView())
+    case 21: AnyView(SetLocationView())
+    case 22: AnyView(SettingTheDateView())
     default: nil
     }
 }

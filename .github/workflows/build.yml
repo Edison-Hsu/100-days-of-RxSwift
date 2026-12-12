@@ -48,6 +48,16 @@ jobs:
           - 28-ImageCarousel
           - 29-MultipleCollectionViews
           - 30-SegmentedControlViews
+          - 31-CustomSearchResults
+          - 32-BasicAnimation
+          - 33-CustomSwipeTransitions
+          - 34-SpringAnimations
+          - 35-CoreAnimationAndMasks1
+          - 36-CoreAnimationAndMasks2
+          - 37-CustomTransitions
+          - 38-InteractiveTransitions
+          - 39-EmbeddedCollectionView
+          - 40-StretchyHeader
           - SwiftUI
     defaults:
       run:

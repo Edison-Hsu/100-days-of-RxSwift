@@ -1,0 +1,223 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		7A4AE14BB19A3C98CF7E9B80 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7223297EFE23309986386BFC /* AppDelegate.swift */; };
+		B2AF51D336B04B8029917440 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9CD4094AC92B8874320FFDA /* ViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		BE38F2864464DD49232C00E6 /* CoreAnimationAndMasks2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CoreAnimationAndMasks2.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7223297EFE23309986386BFC /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDelegate.swift"; sourceTree = "<group>"; };
+		B9CD4094AC92B8874320FFDA /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ViewController.swift"; sourceTree = "<group>"; };
+		12B6AC5A679E3C7D8285B7BC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA13F7F8C69CBDB9E36BD56E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		87E1E8409809538F3AA17F6F = {
+			isa = PBXGroup;
+			children = (
+				A2DEFFC1C5E9735917D88E10 /* CoreAnimationAndMasks2 */,
+				DC2934222D5B4EEA2D56CDA2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A2DEFFC1C5E9735917D88E10 /* CoreAnimationAndMasks2 */ = {
+			isa = PBXGroup;
+			children = (
+				7223297EFE23309986386BFC /* AppDelegate.swift */,
+				B9CD4094AC92B8874320FFDA /* ViewController.swift */,
+				12B6AC5A679E3C7D8285B7BC /* Info.plist */,
+			);
+			path = CoreAnimationAndMasks2;
+			sourceTree = "<group>";
+		};
+		DC2934222D5B4EEA2D56CDA2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BE38F2864464DD49232C00E6 /* CoreAnimationAndMasks2.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		62711111C596C31EE7AC2FBF /* CoreAnimationAndMasks2 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3888C8171979D150469E4BEB /* Build configuration list for PBXNativeTarget "CoreAnimationAndMasks2" */;
+			buildPhases = (
+				AF4DFA3060605159E8A18F71 /* Sources */,
+				AA13F7F8C69CBDB9E36BD56E /* Frameworks */,
+				FA402FC6CEA5CA7E6E4655EC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CoreAnimationAndMasks2;
+			productName = CoreAnimationAndMasks2;
+			productReference = BE38F2864464DD49232C00E6 /* CoreAnimationAndMasks2.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9C814A7DF552E4E651C6FE18 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 3C99059BC233196488F82A7D /* Build configuration list for PBXProject "CoreAnimationAndMasks2" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 87E1E8409809538F3AA17F6F;
+			productRefGroup = DC2934222D5B4EEA2D56CDA2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				62711111C596C31EE7AC2FBF /* CoreAnimationAndMasks2 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FA402FC6CEA5CA7E6E4655EC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AF4DFA3060605159E8A18F71 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7A4AE14BB19A3C98CF7E9B80 /* AppDelegate.swift in Sources */,
+				B2AF51D336B04B8029917440 /* ViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		317571D6D89FCE35570AB6BA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		0975C7869BBEB79F9EEA78B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = iphoneos;
+			};
+			name = Release;
+		};
+		5D8EC714B21A00B991DF8C66 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = CoreAnimationAndMasks2/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "edison.CoreAnimationAndMasks2";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		002929816D3DE2852224D3A8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = CoreAnimationAndMasks2/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "edison.CoreAnimationAndMasks2";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3C99059BC233196488F82A7D /* Build configuration list for PBXProject "CoreAnimationAndMasks2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				317571D6D89FCE35570AB6BA /* Debug */,
+				0975C7869BBEB79F9EEA78B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3888C8171979D150469E4BEB /* Build configuration list for PBXNativeTarget "CoreAnimationAndMasks2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5D8EC714B21A00B991DF8C66 /* Debug */,
+				002929816D3DE2852224D3A8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9C814A7DF552E4E651C6FE18 /* Project object */;
+}

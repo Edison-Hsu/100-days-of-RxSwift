@@ -1,0 +1,223 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AFE184F5EA7A5DBBE113CBB8 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99556E31AE74390759ECD87C /* AppDelegate.swift */; };
+		CC323798FA7504945592D5E0 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FE60D8BCB88D5C18F06D730 /* ViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		16D4B007F00F31A3385AC117 /* SpringAnimations.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SpringAnimations.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		99556E31AE74390759ECD87C /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDelegate.swift"; sourceTree = "<group>"; };
+		2FE60D8BCB88D5C18F06D730 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ViewController.swift"; sourceTree = "<group>"; };
+		F0410559B5B38569C7BE4FC7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A58F0EB5C4119AF6ECDAB568 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2899A3D0D2F8A253B5E8B7CE = {
+			isa = PBXGroup;
+			children = (
+				D1B284AA81AE0A10DD088ADD /* SpringAnimations */,
+				9EFACFE021624A5F3E7431D1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D1B284AA81AE0A10DD088ADD /* SpringAnimations */ = {
+			isa = PBXGroup;
+			children = (
+				99556E31AE74390759ECD87C /* AppDelegate.swift */,
+				2FE60D8BCB88D5C18F06D730 /* ViewController.swift */,
+				F0410559B5B38569C7BE4FC7 /* Info.plist */,
+			);
+			path = SpringAnimations;
+			sourceTree = "<group>";
+		};
+		9EFACFE021624A5F3E7431D1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				16D4B007F00F31A3385AC117 /* SpringAnimations.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A04C8CAF0672F9C2F2C14F9B /* SpringAnimations */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 328BBF1D3225A2D20AC378D6 /* Build configuration list for PBXNativeTarget "SpringAnimations" */;
+			buildPhases = (
+				F5756B81B2E217A4BC1A07C9 /* Sources */,
+				A58F0EB5C4119AF6ECDAB568 /* Frameworks */,
+				3152CB0C0FB0998EF8B902DB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SpringAnimations;
+			productName = SpringAnimations;
+			productReference = 16D4B007F00F31A3385AC117 /* SpringAnimations.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		60E7BDC08FAA40907D244D50 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = CF980286AF2922D65CC5BFB1 /* Build configuration list for PBXProject "SpringAnimations" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2899A3D0D2F8A253B5E8B7CE;
+			productRefGroup = 9EFACFE021624A5F3E7431D1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A04C8CAF0672F9C2F2C14F9B /* SpringAnimations */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3152CB0C0FB0998EF8B902DB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F5756B81B2E217A4BC1A07C9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AFE184F5EA7A5DBBE113CBB8 /* AppDelegate.swift in Sources */,
+				CC323798FA7504945592D5E0 /* ViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A7AF5FBD8D756A41574BFA4B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		F7CD4B9BFEF853516D42E519 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = iphoneos;
+			};
+			name = Release;
+		};
+		D9F02B6304521D0F46BB3169 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = SpringAnimations/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "edison.SpringAnimations";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		337C9D39D2C71B801AC8DB9D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = SpringAnimations/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "edison.SpringAnimations";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CF980286AF2922D65CC5BFB1 /* Build configuration list for PBXProject "SpringAnimations" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7AF5FBD8D756A41574BFA4B /* Debug */,
+				F7CD4B9BFEF853516D42E519 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		328BBF1D3225A2D20AC378D6 /* Build configuration list for PBXNativeTarget "SpringAnimations" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D9F02B6304521D0F46BB3169 /* Debug */,
+				337C9D39D2C71B801AC8DB9D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 60E7BDC08FAA40907D244D50 /* Project object */;
+}

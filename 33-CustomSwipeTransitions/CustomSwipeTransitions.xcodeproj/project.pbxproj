@@ -1,0 +1,223 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AE210EC3C8AC5679D52E627E /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 776252F86A10850A3F150E6A /* AppDelegate.swift */; };
+		8B057F5C6CCBEC5020E442C3 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B163E3268C74BB26A6AA9C8 /* ViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		D119B7E41AF08FEF03B6D101 /* CustomSwipeTransitions.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CustomSwipeTransitions.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		776252F86A10850A3F150E6A /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDelegate.swift"; sourceTree = "<group>"; };
+		5B163E3268C74BB26A6AA9C8 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ViewController.swift"; sourceTree = "<group>"; };
+		02B7788EEC7FAC205DD03FB0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		96A6778AD9D21E3F9805741C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A43DF412E35433458C88892D = {
+			isa = PBXGroup;
+			children = (
+				9F4CD5E77DDDBB473E32D2C1 /* CustomSwipeTransitions */,
+				4AB4A182AE1B7C82F8DEA031 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9F4CD5E77DDDBB473E32D2C1 /* CustomSwipeTransitions */ = {
+			isa = PBXGroup;
+			children = (
+				776252F86A10850A3F150E6A /* AppDelegate.swift */,
+				5B163E3268C74BB26A6AA9C8 /* ViewController.swift */,
+				02B7788EEC7FAC205DD03FB0 /* Info.plist */,
+			);
+			path = CustomSwipeTransitions;
+			sourceTree = "<group>";
+		};
+		4AB4A182AE1B7C82F8DEA031 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D119B7E41AF08FEF03B6D101 /* CustomSwipeTransitions.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EC7E0B6DE04619BA6DD99111 /* CustomSwipeTransitions */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F8C6E3C0A02E9E4F46A0619E /* Build configuration list for PBXNativeTarget "CustomSwipeTransitions" */;
+			buildPhases = (
+				26D95E7318BD94079F607ECA /* Sources */,
+				96A6778AD9D21E3F9805741C /* Frameworks */,
+				40F5C1D749CA28A567C10651 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CustomSwipeTransitions;
+			productName = CustomSwipeTransitions;
+			productReference = D119B7E41AF08FEF03B6D101 /* CustomSwipeTransitions.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2BDAB0DD3396CE7D0377BF1B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 64EE1908092345134CE2FC55 /* Build configuration list for PBXProject "CustomSwipeTransitions" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A43DF412E35433458C88892D;
+			productRefGroup = 4AB4A182AE1B7C82F8DEA031 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EC7E0B6DE04619BA6DD99111 /* CustomSwipeTransitions */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		40F5C1D749CA28A567C10651 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		26D95E7318BD94079F607ECA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AE210EC3C8AC5679D52E627E /* AppDelegate.swift in Sources */,
+				8B057F5C6CCBEC5020E442C3 /* ViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		9F1FE027BA471390057F0EBA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		EF450C188B0EE6A8B41FBD18 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = iphoneos;
+			};
+			name = Release;
+		};
+		B2BA466694C7AA1D57AD2E72 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = CustomSwipeTransitions/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "edison.CustomSwipeTransitions";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A9E99BE760F4EF09AA6A0084 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = CustomSwipeTransitions/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "edison.CustomSwipeTransitions";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		64EE1908092345134CE2FC55 /* Build configuration list for PBXProject "CustomSwipeTransitions" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9F1FE027BA471390057F0EBA /* Debug */,
+				EF450C188B0EE6A8B41FBD18 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F8C6E3C0A02E9E4F46A0619E /* Build configuration list for PBXNativeTarget "CustomSwipeTransitions" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B2BA466694C7AA1D57AD2E72 /* Debug */,
+				A9E99BE760F4EF09AA6A0084 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2BDAB0DD3396CE7D0377BF1B /* Project object */;
+}

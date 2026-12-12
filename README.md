@@ -39,6 +39,56 @@ Original toolchains:
 - Simulator iPhone 7
 - RxSwift 3.0
 
+## PROJECT 30 - SEGMENTED CONTROL VIEWS
+##### Added 2026-12
+
+- Switch child view controllers with `UISegmentedControl.rx.selectedSegmentIndex`
+- SwiftUI: a segmented `Picker` bound to an enum
+
+## PROJECT 29 - MULTIPLE COLLECTION VIEWS
+##### Added 2026-12
+
+- Two collection views, each bound to the same `BehaviorRelay` with `rx.items`
+- SwiftUI: a horizontal `ScrollView` and a `LazyVGrid` reading one `@State`
+
+## PROJECT 28 - IMAGE CAROUSEL
+##### Added 2026-12
+
+- Snap to a card with a `UICollectionViewFlowLayout` subclass
+- Follow the centered card with `rx.contentOffset`
+- SwiftUI: `scrollTargetBehavior(.viewAligned)` and `scrollPosition(id:)`
+
+## PROJECT 27 - SEARCH BAR IN TABLE VIEW
+##### Added 2026-12
+
+- `UISearchController` with `searchBar.rx.text`, `debounce` and `distinctUntilChanged`
+- SwiftUI: `.searchable` and a computed filter
+
+## PROJECT 26 - ACTION SHEET
+##### Added 2026-12
+
+- Wrap `UIAlertController` in `Observable.create` and chain it with `flatMapFirst`
+- SwiftUI: `confirmationDialog`
+
+## PROJECT 25 - SCROLL VIEWS
+##### Added 2026-12
+
+- Paging `UIScrollView` with a page control driven by `rx.contentOffset`
+- SwiftUI: `scrollTargetBehavior(.paging)` and `containerRelativeFrame`
+
+## PROJECT 24 - CUSTOM COLLECTION VIEW
+##### Added 2026-12
+
+- Custom `UICollectionViewCell` bound with `rx.items(cellIdentifier:cellType:)`
+- `rx.modelSelected`
+- SwiftUI: `LazyVGrid`
+
+## PROJECT 23 - CHANGE DATE AND TIME
+##### Added 2026-12
+
+- Push a picker screen and follow its `rx.date` with `flatMapLatest`
+- SwiftUI: pass a `Binding` to the picker screen
+
 ## PROJECT 22 - SETTING THE DATE
 ##### 2016-11-11
 ![gif](gifs/22-SettingTheDate.gif)

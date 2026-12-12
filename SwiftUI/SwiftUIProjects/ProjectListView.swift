@@ -59,6 +59,16 @@ func projectView(for project: ProjectInfo) -> AnyView? {
     case 28: AnyView(ImageCarouselView())
     case 29: AnyView(MultipleCollectionViewsView())
     case 30: AnyView(SegmentedControlViewsView())
+    case 31: AnyView(CustomSearchResultsView())
+    case 32: AnyView(BasicAnimationView())
+    case 33: AnyView(CustomSwipeTransitionsView())
+    case 34: AnyView(SpringAnimationsView())
+    case 35: AnyView(CoreAnimationAndMasks1View())
+    case 36: AnyView(CoreAnimationAndMasks2View())
+    case 37: AnyView(CustomTransitionsView())
+    case 38: AnyView(InteractiveTransitionsView())
+    case 39: AnyView(EmbeddedCollectionViewView())
+    case 40: AnyView(StretchyHeaderView())
     default: nil
     }
 }

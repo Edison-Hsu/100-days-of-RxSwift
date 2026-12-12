@@ -6,8 +6,8 @@ The 40 projects of [samvlu's 100 Days of Swift](https://samvlu.com/index.html), 
 
 | Version | Done |
 |---|---|
-| UIKit + RxSwift | 1–30 (except 3, the iAd framework no longer exists) |
-| SwiftUI | 1, 2, 4–14, 16–30 |
+| UIKit + RxSwift | 1–40 (except 3, the iAd framework no longer exists) |
+| SwiftUI | 1, 2, 4–14, 16–40 |
 
 **UIKit + RxSwift toolchain** (after the RxSwift 6 migration)
 - Swift 5
@@ -38,6 +38,67 @@ Original toolchains:
 - iOS 10.0
 - Simulator iPhone 7
 - RxSwift 3.0
+
+## PROJECT 40 - STRETCHY HEADER
+##### Added 2026-12
+
+- Resize a header from `tableView.rx.contentOffset`
+- SwiftUI: a `GeometryReader` reading its own `minY` in the scroll view
+
+## PROJECT 39 - EMBEDDED COLLECTION VIEW
+##### Added 2026-12
+
+- A collection view in each table cell, rebound per cell with a fresh `DisposeBag` in `prepareForReuse`
+- SwiftUI: horizontal `ScrollView`s inside a vertical one
+
+## PROJECT 38 - INTERACTIVE TRANSITIONS
+##### Added 2026-12
+
+- Drive `UIPercentDrivenInteractiveTransition` from `UIPanGestureRecognizer.rx.event`
+- SwiftUI: an offset that follows a `DragGesture`, with `predictedEndTranslation` for flicks
+
+## PROJECT 37 - CUSTOM TRANSITIONS
+##### Added 2026-12
+
+- Circular reveal with a transitioning delegate and an animated `CAShapeLayer` mask
+- SwiftUI: an overlay masked by a growing `Circle`
+
+## PROJECT 36 - CORE ANIMATION & MASKS 2
+##### Added 2026-12
+
+- Shimmering text: `CAGradientLayer` masked by `CATextLayer`
+- Bind a slider to `CAShapeLayer.strokeEnd` with a custom `Binder`
+- SwiftUI: `.mask { Text }` and `Circle().trim`
+
+## PROJECT 35 - CORE ANIMATION & MASKS 1
+##### Added 2026-12
+
+- Reveal through a star `CAShapeLayer` mask animated with `CABasicAnimation`
+- SwiftUI: a custom `Shape` as `.mask` with `scaleEffect`
+
+## PROJECT 34 - SPRING ANIMATIONS
+##### Added 2026-12
+
+- `UIView.animate(usingSpringWithDamping:)` with sliders combined through `withLatestFrom`
+- SwiftUI: `.interpolatingSpring(duration:bounce:initialVelocity:)`
+
+## PROJECT 33 - CUSTOM SWIPE TRANSITIONS
+##### Added 2026-12
+
+- Push and pop from `UISwipeGestureRecognizer.rx.event` with a custom navigation animator
+- SwiftUI: asymmetric `.transition`s driven by a `DragGesture`
+
+## PROJECT 32 - BASIC ANIMATION
+##### Added 2026-12
+
+- Merge button taps into one stream of animations for `UIView.animate`
+- SwiftUI: `withAnimation`, including its completion
+
+## PROJECT 31 - CUSTOM SEARCH RESULTS
+##### Added 2026-12
+
+- A results controller for `UISearchController`, fed by `debounce` + `flatMapLatest`
+- SwiftUI: `.task(id:)` cancels the previous search
 
 ## PROJECT 30 - SEGMENTED CONTROL VIEWS
 ##### Added 2026-12

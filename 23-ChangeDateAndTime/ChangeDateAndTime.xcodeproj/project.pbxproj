@@ -1,0 +1,223 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		8404C9FB365A51EF67E379A6 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21B2C4E25E9B64649856397D /* AppDelegate.swift */; };
+		5E1E64E27DC7854F0D736223 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0B00D02003C20B8D3C8C833 /* ViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A66EABD8BFEC5A1B7051ABB3 /* ChangeDateAndTime.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ChangeDateAndTime.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		21B2C4E25E9B64649856397D /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDelegate.swift"; sourceTree = "<group>"; };
+		F0B00D02003C20B8D3C8C833 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ViewController.swift"; sourceTree = "<group>"; };
+		0C67D6DDBD6137E219D57D26 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4E18FC1857EFC4EF05DA9EA5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BE34370841A3198A9AA42CF7 = {
+			isa = PBXGroup;
+			children = (
+				AF91D55EEF853D5884A0FAA9 /* ChangeDateAndTime */,
+				313DFBF9895976EA615FAA29 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AF91D55EEF853D5884A0FAA9 /* ChangeDateAndTime */ = {
+			isa = PBXGroup;
+			children = (
+				21B2C4E25E9B64649856397D /* AppDelegate.swift */,
+				F0B00D02003C20B8D3C8C833 /* ViewController.swift */,
+				0C67D6DDBD6137E219D57D26 /* Info.plist */,
+			);
+			path = ChangeDateAndTime;
+			sourceTree = "<group>";
+		};
+		313DFBF9895976EA615FAA29 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A66EABD8BFEC5A1B7051ABB3 /* ChangeDateAndTime.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		143F7AA7B16110289519D83C /* ChangeDateAndTime */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1F404B58005431AF37ABE99A /* Build configuration list for PBXNativeTarget "ChangeDateAndTime" */;
+			buildPhases = (
+				8A3E573A743FF93897EAD691 /* Sources */,
+				4E18FC1857EFC4EF05DA9EA5 /* Frameworks */,
+				52C2653E06EB878D7FBBA1BA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ChangeDateAndTime;
+			productName = ChangeDateAndTime;
+			productReference = A66EABD8BFEC5A1B7051ABB3 /* ChangeDateAndTime.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9BA702E41F5EA5DCDDF519BE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 0AA0C6A58D8A69803DB1D9E9 /* Build configuration list for PBXProject "ChangeDateAndTime" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BE34370841A3198A9AA42CF7;
+			productRefGroup = 313DFBF9895976EA615FAA29 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				143F7AA7B16110289519D83C /* ChangeDateAndTime */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		52C2653E06EB878D7FBBA1BA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8A3E573A743FF93897EAD691 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8404C9FB365A51EF67E379A6 /* AppDelegate.swift in Sources */,
+				5E1E64E27DC7854F0D736223 /* ViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2B4D6852373456E6A3B46FF1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		96AD26C3ED9A97533EF6013D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = iphoneos;
+			};
+			name = Release;
+		};
+		6812E5A1E4B55297585FE714 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = ChangeDateAndTime/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "edison.ChangeDateAndTime";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		17C61DBEA527936A1E7359B8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = ChangeDateAndTime/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "edison.ChangeDateAndTime";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0AA0C6A58D8A69803DB1D9E9 /* Build configuration list for PBXProject "ChangeDateAndTime" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B4D6852373456E6A3B46FF1 /* Debug */,
+				96AD26C3ED9A97533EF6013D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1F404B58005431AF37ABE99A /* Build configuration list for PBXNativeTarget "ChangeDateAndTime" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6812E5A1E4B55297585FE714 /* Debug */,
+				17C61DBEA527936A1E7359B8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9BA702E41F5EA5DCDDF519BE /* Project object */;
+}

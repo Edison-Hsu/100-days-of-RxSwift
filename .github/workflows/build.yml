@@ -40,6 +40,14 @@ jobs:
           - 20-SaveDateLocationPhoto
           - 21-SetLocation
           - 22-SettingTheDate
+          - 23-ChangeDateAndTime
+          - 24-CustomCollectionView
+          - 25-ScrollViews
+          - 26-ActionSheet
+          - 27-SearchBarInTableView
+          - 28-ImageCarousel
+          - 29-MultipleCollectionViews
+          - 30-SegmentedControlViews
           - SwiftUI
     defaults:
       run:

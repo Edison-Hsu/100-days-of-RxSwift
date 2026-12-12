@@ -6,13 +6,13 @@ The 40 projects of [samvlu's 100 Days of Swift](https://samvlu.com/index.html), 
 
 | Version | Done |
 |---|---|
-| UIKit + RxSwift | 1–22 (except 3, the iAd framework no longer exists) |
-| SwiftUI | 1, 2, 4–14, 16–22 |
+| UIKit + RxSwift | 1–30 (except 3, the iAd framework no longer exists) |
+| SwiftUI | 1, 2, 4–14, 16–30 |
 
 **UIKit + RxSwift toolchain** (after the RxSwift 6 migration)
 - Swift 5
 - Xcode 15 or later
-- iOS 12.0+
+- iOS 12.0+ (projects 23 and later: iOS 13.0+, built in code without storyboards)
 - RxSwift / RxCocoa / RxRelay 6.9, RxDataSources 5.0
 - CocoaPods. Dependencies are no longer committed, so run `pod install` in a project folder and then open its `.xcworkspace`
 
